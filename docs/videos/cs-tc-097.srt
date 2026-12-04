@@ -1,0 +1,44 @@
+1
+00:00:22,185 --> 00:00:28,205
+Bonjour, Marinette. Tu as passé de bonnes vacances ?
+Hello, Marinette. Did you have a good holiday?
+
+2
+00:00:29,205 --> 00:00:35,081
+Oui, merci. Je suis allée à la mer avec ma famille.
+Yes, thanks. I went to the seaside with my family.
+
+3
+00:00:36,481 --> 00:00:38,853
+C'était où ?
+Where was it?
+
+4
+00:00:38,953 --> 00:00:43,173
+Dans un petit village, près de la plage.
+In a small village, near the beach.
+
+5
+00:00:55,215 --> 00:00:57,587
+Tu as nagé ?
+Did you swim?
+
+6
+00:00:58,587 --> 00:01:01,991
+Oui, et j'ai vu le soleil.
+Yes, and I saw the sun.
+
+7
+00:01:03,491 --> 00:01:09,391
+C'est bien ! Moi, j'ai visité la ville avec mon frère.
+That's nice! I visited the city with my brother.
+
+8
+00:01:10,791 --> 00:01:14,003
+C'était pendant les vacances ?
+Was that during the holidays?
+
+9
+00:01:15,003 --> 00:01:18,623
+Oui, et nous avons beaucoup marché.
+Yes, and we walked a lot.
