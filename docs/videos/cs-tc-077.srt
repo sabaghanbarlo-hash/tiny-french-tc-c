@@ -1,0 +1,44 @@
+1
+00:00:22,041 --> 00:00:25,949
+Bonjour, j'ai un problème avec le lait.
+Hello, I have a problem with milk.
+
+2
+00:00:27,349 --> 00:00:31,137
+Bonjour, je suis votre médecin.
+Hello, I’m your doctor.
+
+3
+00:00:33,837 --> 00:00:37,745
+Je ne peux pas boire de lait, s'il vous plaît.
+I can’t drink milk, please.
+
+4
+00:00:37,845 --> 00:00:42,689
+D'accord. Vous avez un autre problème ?
+All right. Do you have another problem?
+
+5
+00:00:55,231 --> 00:00:58,683
+Non, seulement avec le lait.
+No, only with milk.
+
+6
+00:01:00,083 --> 00:01:03,871
+Vous avez un médicament pour ce problème ?
+Do you have medicine for this problem?
+
+7
+00:01:05,771 --> 00:01:09,847
+Oui, j'ai un médicament dans mon sac.
+Yes, I have medicine in my bag.
+
+8
+00:01:11,247 --> 00:01:15,419
+Je vais écrire le problème dans votre dossier.
+I’m going to write the problem in your file.
+
+9
+00:01:17,019 --> 00:01:20,735
+Merci, vous êtes très gentille.
+Thank you, you’re very kind.

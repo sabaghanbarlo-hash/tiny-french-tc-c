@@ -1,0 +1,44 @@
+1
+00:00:21,561 --> 00:00:26,789
+Salut, Marinette ! Tu aimes la musique ?
+Hi, Marinette! Do you like music?
+
+2
+00:00:27,789 --> 00:00:33,905
+Oui, beaucoup ! Et toi, tu écoutes souvent la radio ?
+Yes, a lot! And you, do you often listen to the radio?
+
+3
+00:00:34,905 --> 00:00:39,677
+Oui, j’écoute la radio, surtout le soir.
+Yes, I listen to the radio, especially in the evening.
+
+4
+00:00:41,077 --> 00:00:44,001
+Tu aimes la musique aussi ?
+Do you like music too?
+
+5
+00:00:55,643 --> 00:01:00,223
+Oui, et j’aime chanter. Et toi ?
+Yes, and I like to sing. And you?
+
+6
+00:01:01,223 --> 00:01:05,659
+Moi, j’aime danser, mais je chante peu.
+I like to dance, but I don’t sing much.
+
+7
+00:01:07,059 --> 00:01:10,223
+Tu veux aller au concert demain ?
+Do you want to go to the concert tomorrow?
+
+8
+00:01:10,323 --> 00:01:15,047
+Oui, avec plaisir ! Quand ?
+Yes, gladly! When?
+
+9
+00:01:16,047 --> 00:01:19,403
+À sept heures, si tu veux.
+At seven o’clock, if you like.

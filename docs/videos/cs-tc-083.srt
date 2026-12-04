@@ -1,0 +1,44 @@
+1
+00:00:21,633 --> 00:00:27,341
+Bonjour, Marinette. Tu veux visiter le musée ?
+Hello, Marinette. Do you want to visit the museum?
+
+2
+00:00:28,741 --> 00:00:34,161
+Bonjour, Adrien. Je veux voir les photos.
+Hello, Adrien. I want to see the photos.
+
+3
+00:00:35,561 --> 00:00:39,085
+Tu veux voir le château ou les photos ?
+Do you want to see the castle or the photos?
+
+4
+00:00:39,185 --> 00:00:43,981
+Je préfère voir les photos. Et toi ?
+I prefer to see the photos. And you?
+
+5
+00:00:55,623 --> 00:00:59,843
+Je veux voir le château, mais je peux attendre.
+I want to see the castle, but I can wait.
+
+6
+00:01:01,443 --> 00:01:06,767
+Merci. Nous pouvons voir les photos ensemble.
+Thanks. We can see the photos together.
+
+7
+00:01:06,867 --> 00:01:11,783
+Bonne idée. Le château est très ancien.
+Good idea. The castle is very old.
+
+8
+00:01:13,183 --> 00:01:17,163
+Alors, allons voir les photos d'abord.
+Then, let's see the photos first.
+
+9
+00:01:17,263 --> 00:01:21,051
+Oui, puis nous allons voir le château.
+Yes, then we'll see the castle.

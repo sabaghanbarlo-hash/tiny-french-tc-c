@@ -1,0 +1,44 @@
+1
+00:00:22,233 --> 00:00:27,773
+Bonjour, je voudrais un rendez-vous avec le médecin, s'il vous plaît.
+Hello, I’d like an appointment with the doctor, please.
+
+2
+00:00:29,173 --> 00:00:34,401
+Bonjour. Vous voulez un rendez-vous aujourd'hui ?
+Hello. Would you like an appointment today?
+
+3
+00:00:35,801 --> 00:00:39,733
+Non, je voudrais voir le médecin demain.
+No, I’d like to see the doctor tomorrow.
+
+4
+00:00:41,133 --> 00:00:46,193
+D'accord. Vous pouvez venir demain matin ?
+All right. Can you come tomorrow morning?
+
+5
+00:00:57,835 --> 00:01:02,007
+Oui, demain matin, s'il vous plaît.
+Yes, tomorrow morning, please.
+
+6
+00:01:03,407 --> 00:01:08,107
+À neuf heures. Vous avez de la fièvre ?
+At nine o’clock. Do you have a fever?
+
+7
+00:01:09,507 --> 00:01:13,079
+Non, mais j'ai mal à la gorge.
+No, but I have a sore throat.
+
+8
+00:01:14,479 --> 00:01:19,299
+D'accord. Le nom, s'il vous plaît ?
+All right. Your name, please?
+
+9
+00:01:20,899 --> 00:01:25,695
+Adrien. Merci, au revoir.
+Adrien. Thank you, goodbye.

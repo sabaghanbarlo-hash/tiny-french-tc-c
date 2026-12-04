@@ -1,0 +1,44 @@
+1
+00:00:21,657 --> 00:00:27,413
+Bonjour, Marinette. Il pleut beaucoup aujourd'hui.
+Hello, Marinette. It's raining a lot today.
+
+2
+00:00:28,413 --> 00:00:31,817
+Oui, restons à la maison.
+Yes, let's stay at home.
+
+3
+00:00:33,217 --> 00:00:36,309
+Que veux-tu faire dans le salon ?
+What do you want to do in the living room?
+
+4
+00:00:37,309 --> 00:00:41,529
+Nous pouvons regarder un film ou lire un livre.
+We can watch a film or read a book.
+
+5
+00:00:53,671 --> 00:00:58,299
+Bonne idée. Tu préfères le film ?
+Good idea. Do you prefer the film?
+
+6
+00:01:00,999 --> 00:01:04,811
+Oui, mais préparons du thé aussi.
+Yes, but let's make some tea too.
+
+7
+00:01:06,211 --> 00:01:10,815
+D'accord. Je vais préparer le thé.
+All right. I'm going to make the tea.
+
+8
+00:01:12,415 --> 00:01:17,307
+Merci ! Je prends un livre pour après.
+Thanks! I'll take a book for later.
+
+9
+00:01:18,307 --> 00:01:22,599
+Parfait, alors nous allons regarder le film.
+Perfect, then we're going to watch the film.
