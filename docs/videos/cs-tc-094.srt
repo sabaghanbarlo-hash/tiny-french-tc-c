@@ -1,0 +1,44 @@
+1
+00:00:21,561 --> 00:00:27,173
+Bonjour, Marinette. Tu as vu le film hier ?
+Hello, Marinette. Did you see the film yesterday?
+
+2
+00:00:28,173 --> 00:00:31,913
+Oui, je l’ai vu avec une copine.
+Yes, I saw it with a friend.
+
+3
+00:00:33,313 --> 00:00:36,165
+Tu as aimé le film ?
+Did you like the film?
+
+4
+00:00:36,265 --> 00:00:41,685
+Oui, beaucoup. Le film est vraiment drôle.
+Yes, a lot. The film is really funny.
+
+5
+00:00:53,327 --> 00:00:57,811
+Moi aussi. L’acteur est très bon.
+Me too. The actor is very good.
+
+6
+00:00:59,211 --> 00:01:01,607
+Et la musique ?
+And the music?
+
+7
+00:01:01,707 --> 00:01:05,495
+Elle est belle, et le film est très bon.
+It’s beautiful, and the film is very good.
+
+8
+00:01:06,495 --> 00:01:11,819
+D’accord. Tu veux revoir le film avec moi ?
+Okay. Do you want to watch the film again with me?
+
+9
+00:01:11,919 --> 00:01:15,203
+Oui, avec plaisir.
+Yes, gladly.

@@ -1,0 +1,44 @@
+1
+00:00:21,801 --> 00:00:26,765
+Bonjour, madame. Vous êtes blessée ?
+Hello, ma’am. Are you injured?
+
+2
+00:00:28,165 --> 00:00:31,305
+Je suis tombée sur le chemin.
+I fell on the path.
+
+3
+00:00:32,705 --> 00:00:35,605
+Vous avez mal à la jambe ?
+Does your leg hurt?
+
+4
+00:00:36,605 --> 00:00:40,585
+Oui, j'ai mal, mais je peux marcher.
+Yes, I’m in pain, but I can walk.
+
+5
+00:00:52,627 --> 00:00:55,575
+Vous voulez une ambulance ?
+Would you like an ambulance?
+
+6
+00:00:57,175 --> 00:01:03,147
+Non, merci. Appelez les secours, s'il vous plaît.
+No, thank you. Please call emergency services.
+
+7
+00:01:04,147 --> 00:01:08,895
+Oui. Je vais appeler les secours maintenant.
+Yes. I’m going to call emergency services now.
+
+8
+00:01:08,995 --> 00:01:14,199
+Merci, monsieur. Je suis inquiète.
+Thank you, sir. I’m worried.
+
+9
+00:01:14,299 --> 00:01:18,063
+Restez ici, je suis avec vous.
+Stay here; I’m with you.

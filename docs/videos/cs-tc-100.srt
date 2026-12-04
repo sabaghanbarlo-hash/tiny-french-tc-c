@@ -1,0 +1,44 @@
+1
+00:00:21,489 --> 00:00:26,909
+Bonjour, Marinette ! Tu te promènes aussi ?
+Hello, Marinette! Are you out for a walk too?
+
+2
+00:00:28,409 --> 00:00:34,477
+Bonjour, Adrien ! Oui, le soleil me rend heureuse.
+Hello, Adrien! Yes, the sun makes me happy.
+
+3
+00:00:35,477 --> 00:00:39,889
+Moi, je suis content quand je marche dans le parc.
+I’m happy when I walk in the park.
+
+4
+00:00:41,289 --> 00:00:45,293
+J'aime parler avec ma famille et me promener.
+I like talking with my family and going for walks.
+
+5
+00:00:56,935 --> 00:01:00,651
+Un bon repas avec un ami me rend heureux.
+A good meal with a friend makes me happy.
+
+6
+00:01:02,051 --> 00:01:05,719
+Et toi, qu'est-ce qui te rend heureux ?
+And you, what makes you happy?
+
+7
+00:01:05,819 --> 00:01:10,471
+J'aime le calme, le soleil et marcher dans le parc.
+I like the peace, the sunshine, and walking in the park.
+
+8
+00:01:11,971 --> 00:01:17,367
+Moi aussi ! J'aime marcher et parler avec les gens.
+Me too! I like walking and talking with people.
+
+9
+00:01:18,367 --> 00:01:24,771
+Alors, marchons ensemble. Bonne journée, Marinette !
+Then let’s walk together. Have a nice day, Marinette!

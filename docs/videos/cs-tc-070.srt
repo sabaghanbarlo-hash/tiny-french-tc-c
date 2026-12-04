@@ -1,0 +1,44 @@
+1
+00:00:21,873 --> 00:00:25,373
+Bonjour, je m'appelle Adrien.
+Hello, my name is Adrien.
+
+2
+00:00:26,773 --> 00:00:35,337
+Bonjour, Adrien. Bienvenue au bureau. Vous êtes ici pour un entretien d'embauche ?
+Hello, Adrien. Welcome to the office. Are you here for a job interview?
+
+3
+00:00:36,337 --> 00:00:40,221
+Oui, je suis ici pour un emploi.
+Yes, I am here for a job.
+
+4
+00:00:41,621 --> 00:00:44,833
+Pourquoi voulez-vous un emploi ?
+Why do you want a job?
+
+5
+00:00:56,875 --> 00:01:00,471
+Je veux travailler dans une entreprise.
+I want to work at a company.
+
+6
+00:01:01,871 --> 00:01:04,939
+Vous avez déjà un emploi ?
+Do you already have a job?
+
+7
+00:01:05,039 --> 00:01:08,155
+Je n'ai pas d'emploi maintenant.
+I don't have a job right now.
+
+8
+00:01:09,555 --> 00:01:12,551
+Vous pouvez commencer quand ?
+When can you start?
+
+9
+00:01:14,151 --> 00:01:17,915
+Je peux commencer demain, merci.
+I can start tomorrow, thank you.
