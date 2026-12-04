@@ -1,0 +1,44 @@
+1
+00:00:21,633 --> 00:00:28,397
+Bonjour, Marinette. Tu as un morceau de papier, s'il te plaît ?
+Hello, Marinette. Do you have a piece of paper, please?
+
+2
+00:00:29,397 --> 00:00:34,985
+Oui, j'ai un morceau de papier. Tu es blessé ?
+Yes, I have a piece of paper. Are you hurt?
+
+3
+00:00:35,985 --> 00:00:39,197
+Oui, je saigne au doigt.
+Yes, my finger is bleeding.
+
+4
+00:00:40,597 --> 00:00:43,953
+Voici un morceau de papier.
+Here’s a piece of paper.
+
+5
+00:00:56,195 --> 00:01:00,199
+Merci. Tu peux m'aider ?
+Thanks. Can you help me?
+
+6
+00:01:01,199 --> 00:01:06,115
+Oui, bien sûr. Donne-moi la main.
+Yes, of course. Give me your hand.
+
+7
+00:01:07,115 --> 00:01:11,191
+Voilà. J'ai mal au doigt.
+There. My finger hurts.
+
+8
+00:01:12,591 --> 00:01:17,723
+Tu vas bien ? Je mets le papier sur ton doigt.
+Are you okay? I’m putting the paper on your finger.
+
+9
+00:01:19,323 --> 00:01:24,503
+Merci, c'est très gentil. Je vais mieux.
+Thanks, that’s very kind. I’m feeling better.

@@ -1,0 +1,44 @@
+1
+00:00:22,797 --> 00:00:27,137
+Bonjour Marinette, tu as un nouveau portable ?
+Hello, Marinette. Do you have a new phone?
+
+2
+00:00:28,537 --> 00:00:33,453
+Bonjour Adrien. Oui, il est nouveau.
+Hello, Adrien. Yes, it is new.
+
+3
+00:00:34,453 --> 00:00:38,217
+Il est grand, et l’écran est très beau.
+It is big, and the screen is very beautiful.
+
+4
+00:00:38,317 --> 00:00:42,465
+Le portable est petit, mais pratique.
+The phone is small, but practical.
+
+5
+00:00:54,607 --> 00:00:58,299
+Oui, il est petit et très léger.
+Yes, it is small and very light.
+
+6
+00:00:59,699 --> 00:01:03,799
+Tu peux me montrer l’écran, s’il te plaît ?
+Can you show me the screen, please?
+
+7
+00:01:03,899 --> 00:01:08,143
+Oui, regarde : l’écran est plus grand.
+Yes, look: the screen is bigger.
+
+8
+00:01:09,143 --> 00:01:13,459
+Oui, ils sont différents, mais pratiques.
+Yes, they are different, but practical.
+
+9
+00:01:13,559 --> 00:01:17,323
+Oui, les deux sont très pratiques.
+Yes, both are very practical.

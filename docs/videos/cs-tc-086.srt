@@ -1,0 +1,44 @@
+1
+00:00:22,869 --> 00:00:29,177
+Bonjour, Marinette. Tu veux acheter un billet pour le concert ?
+Hello, Marinette. Do you want to buy a ticket for the concert?
+
+2
+00:00:30,177 --> 00:00:35,837
+Oui, merci. Où est la caisse, s'il vous plaît ?
+Yes, thanks. Where is the ticket office, please?
+
+3
+00:00:37,237 --> 00:00:40,689
+Elle est là, devant le théâtre.
+It's there, in front of the theater.
+
+4
+00:00:42,089 --> 00:00:44,989
+Combien coûte un billet ?
+How much is a ticket?
+
+5
+00:00:58,431 --> 00:01:03,179
+Il coûte dix euros. Tu veux deux billets ?
+It costs ten euros. Do you want two tickets?
+
+6
+00:01:04,179 --> 00:01:09,551
+Oui, merci. Je peux payer par carte ?
+Yes, thanks. Can I pay by card?
+
+7
+00:01:10,551 --> 00:01:16,403
+Oui, bien sûr. Le paiement par carte est possible.
+Yes, of course. Payment by card is possible.
+
+8
+00:01:18,003 --> 00:01:23,423
+Alors, je prends deux billets. Merci beaucoup !
+Then, I'll take two tickets. Thanks a lot!
+
+9
+00:01:23,523 --> 00:01:28,343
+Voilà. Le concert commence bientôt.
+There you go. The concert starts soon.

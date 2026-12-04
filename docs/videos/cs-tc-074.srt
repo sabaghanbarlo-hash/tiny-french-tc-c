@@ -1,0 +1,44 @@
+1
+00:00:21,705 --> 00:00:27,269
+Allô, bonjour, je demande une ambulance, s'il vous plaît.
+Hello, good morning. I am asking for an ambulance, please.
+
+2
+00:00:28,669 --> 00:00:32,529
+Bonjour. Où êtes-vous ?
+Hello. Where are you?
+
+3
+00:00:33,529 --> 00:00:37,437
+Je suis à la maison avec un enfant malade.
+I am at home with a sick child.
+
+4
+00:00:38,837 --> 00:00:41,665
+Est-ce qu'il respire ?
+Is he breathing?
+
+5
+00:00:53,307 --> 00:00:56,855
+Oui, mais il est très malade.
+Yes, but he is very sick.
+
+6
+00:00:57,855 --> 00:01:03,443
+D'accord. Restez avec lui, s'il vous plaît.
+All right. Stay with him, please.
+
+7
+00:01:03,543 --> 00:01:07,835
+Oui. Les secours arrivent quand ?
+Yes. When are the emergency services arriving?
+
+8
+00:01:09,235 --> 00:01:14,175
+Maintenant. Ne bougez pas, s'il vous plaît.
+Now. Please don't move.
+
+9
+00:01:15,775 --> 00:01:19,131
+Merci, j'attends ici.
+Thank you. I'm waiting here.

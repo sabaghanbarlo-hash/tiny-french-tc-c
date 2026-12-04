@@ -1,0 +1,44 @@
+1
+00:00:21,489 --> 00:00:25,901
+Bonjour Marinette, tu manges pendant la pause ?
+Hello, Marinette. Do you eat during the break?
+
+2
+00:00:27,801 --> 00:00:32,165
+Oui, je prends souvent du pain et du fromage.
+Yes, I often have bread and cheese.
+
+3
+00:00:33,565 --> 00:00:36,417
+Tu aimes aussi les pâtes ?
+Do you like pasta too?
+
+4
+00:00:37,317 --> 00:00:42,713
+Oui, j'aime beaucoup les pâtes. Et tu aimes le riz ?
+Yes, I really like pasta. And do you like rice?
+
+5
+00:00:54,855 --> 00:00:58,787
+J'aime le riz, mais je préfère le poulet.
+I like rice, but I prefer chicken.
+
+6
+00:01:00,187 --> 00:01:04,167
+Tu prends le déjeuner ici, au bureau ?
+Do you have lunch here, at the office?
+
+7
+00:01:04,267 --> 00:01:08,223
+Oui, je mange ici avec les collègues.
+Yes, I eat here with my coworkers.
+
+8
+00:01:10,523 --> 00:01:14,791
+C'est bon. Tu veux du café ?
+That's good. Do you want some coffee?
+
+9
+00:01:16,391 --> 00:01:21,163
+Non, merci. Je préfère l'eau.
+No, thank you. I prefer water.

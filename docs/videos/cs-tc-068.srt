@@ -1,0 +1,44 @@
+1
+00:00:21,801 --> 00:00:28,181
+Bonjour, Marinette. Tu veux manger avec moi pendant la pause ?
+Hello, Marinette. Do you want to eat with me during the break?
+
+2
+00:00:29,181 --> 00:00:34,481
+Oui, avec plaisir. Où veux-tu aller ?
+Yes, with pleasure. Where do you want to go?
+
+3
+00:00:35,881 --> 00:00:39,813
+Nous pouvons aller au restaurant près du bureau.
+We can go to the restaurant near the office.
+
+4
+00:00:39,913 --> 00:00:45,165
+Bonne idée. Le restaurant est ouvert maintenant ?
+Good idea. Is the restaurant open now?
+
+5
+00:00:56,807 --> 00:01:00,571
+Oui, le restaurant n’est pas cher.
+Yes, the restaurant isn’t expensive.
+
+6
+00:01:01,971 --> 00:01:05,423
+Tu veux les pâtes ou le poisson ?
+Do you want pasta or fish?
+
+7
+00:01:06,823 --> 00:01:11,259
+Je préfère le poisson. Et toi ?
+I prefer fish. And you?
+
+8
+00:01:12,659 --> 00:01:17,479
+Je prends les pâtes. Nous partons maintenant ?
+I’ll have the pasta. Shall we leave now?
+
+9
+00:01:18,479 --> 00:01:21,331
+Oui, allons-y !
+Yes, let’s go!
