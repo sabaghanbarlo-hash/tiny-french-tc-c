@@ -1,0 +1,44 @@
+1
+00:00:22,041 --> 00:00:25,229
+Bonjour, vous avez mal où ?
+Hello, where does it hurt?
+
+2
+00:00:26,629 --> 00:00:30,513
+Bonjour, j'ai mal à la tête.
+Hello, I have a headache.
+
+3
+00:00:31,913 --> 00:00:35,461
+Quand avez-vous commencé à avoir mal ?
+When did you start having pain?
+
+4
+00:00:35,561 --> 00:00:39,229
+J'ai commencé à avoir mal hier.
+I started having pain yesterday.
+
+5
+00:00:51,271 --> 00:00:54,315
+Vous avez mal quand vous mangez ?
+Does it hurt when you eat?
+
+6
+00:00:55,315 --> 00:00:59,007
+Oui, surtout quand il fait froid.
+Yes, especially when it's cold.
+
+7
+00:01:00,407 --> 00:01:03,499
+C'est à gauche ou à droite ?
+Is it on the left or the right?
+
+8
+00:01:04,899 --> 00:01:09,383
+À gauche. Vous pouvez regarder ?
+On the left. Can you take a look?
+
+9
+00:01:10,383 --> 00:01:14,603
+Oui, ouvrez la bouche, s'il vous plaît.
+Yes, open your mouth, please.

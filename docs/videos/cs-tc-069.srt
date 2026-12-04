@@ -1,0 +1,44 @@
+1
+00:00:21,921 --> 00:00:28,397
+Bonjour, pardon. Où est la classe de français, s'il vous plaît ?
+Hello, excuse me. Where is the French classroom, please?
+
+2
+00:00:29,797 --> 00:00:35,193
+Bonjour. Elle est à gauche, près du bureau.
+Hello. It is on the left, near the office.
+
+3
+00:00:36,593 --> 00:00:39,349
+Je tourne à gauche ?
+Do I turn left?
+
+4
+00:00:40,349 --> 00:00:43,561
+Oui, puis tout droit.
+Yes, then straight ahead.
+
+5
+00:00:55,603 --> 00:00:58,143
+C'est loin d'ici ?
+Is it far from here?
+
+6
+00:00:59,543 --> 00:01:04,675
+Non, c'est près. La porte est ouverte.
+No, it's nearby. The door is open.
+
+7
+00:01:06,075 --> 00:01:08,543
+Je peux entrer ?
+Can I come in?
+
+8
+00:01:09,543 --> 00:01:12,563
+Oui, bien sûr.
+Yes, of course.
+
+9
+00:01:14,163 --> 00:01:17,759
+Merci beaucoup, au revoir.
+Thank you very much, goodbye.

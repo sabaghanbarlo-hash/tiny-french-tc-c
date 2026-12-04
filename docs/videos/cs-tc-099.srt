@@ -1,0 +1,44 @@
+1
+00:00:21,777 --> 00:00:27,269
+Bonjour, Marinette. Que veux-tu apprendre ?
+Hello, Marinette. What do you want to learn?
+
+2
+00:00:28,669 --> 00:00:34,473
+Bonjour, Adrien. Je veux apprendre le français.
+Hello, Adrien. I want to learn French.
+
+3
+00:00:35,473 --> 00:00:39,237
+Je veux aussi apprendre à parler français.
+I also want to learn to speak French.
+
+4
+00:00:40,237 --> 00:00:45,249
+C'est bien. Tu veux apprendre avec un livre ?
+That's good. Do you want to learn with a book?
+
+5
+00:00:57,391 --> 00:01:00,939
+Mais je veux apprendre dans la classe.
+But I want to learn in the classroom.
+
+6
+00:01:02,339 --> 00:01:05,887
+Tu veux aussi apprendre à écrire ?
+Do you also want to learn to write?
+
+7
+00:01:06,887 --> 00:01:10,339
+Oui, et je veux lire un livre.
+Yes, and I want to read a book.
+
+8
+00:01:11,739 --> 00:01:16,895
+Très bien ! Nous pouvons étudier ensemble.
+Very good! We can study together.
+
+9
+00:01:18,495 --> 00:01:23,531
+Merci, Marinette. À demain !
+Thanks, Marinette. See you tomorrow!

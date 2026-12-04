@@ -1,0 +1,44 @@
+1
+00:00:21,873 --> 00:00:25,109
+Bonsoir, vous venez d'où ?
+Good evening, where are you from?
+
+2
+00:00:26,509 --> 00:00:30,969
+Je viens d'une grande ville. Et vous ?
+I come from a big city. And you?
+
+3
+00:00:31,969 --> 00:00:36,285
+Je viens d'un petit village, près de la montagne.
+I come from a small village near the mountain.
+
+4
+00:00:37,685 --> 00:00:42,121
+La ville est bruyante, mais le centre est très beau.
+The city is noisy, but the center is very beautiful.
+
+5
+00:00:53,763 --> 00:00:57,983
+Le village est calme, avec un grand parc.
+The village is quiet, with a big park.
+
+6
+00:00:59,383 --> 00:01:02,955
+Un grand parc est aussi dans la ville.
+A big park is also in the city.
+
+7
+00:01:04,355 --> 00:01:07,015
+Vous aimez la ville ?
+Do you like the city?
+
+8
+00:01:08,015 --> 00:01:12,211
+Oui, beaucoup. Et vous ?
+Yes, very much. And you?
+
+9
+00:01:13,211 --> 00:01:18,055
+Oui, j'aime le village. Merci !
+Yes, I like the village. Thank you!
