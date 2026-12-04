@@ -1,0 +1,44 @@
+1
+00:00:21,705 --> 00:00:26,645
+Bonjour, je dois remplir un document, s'il vous plaît.
+Hello, I need to fill in a document, please.
+
+2
+00:00:28,045 --> 00:00:33,345
+Bonjour. Bien sûr, je peux vous aider.
+Hello. Of course, I can help you.
+
+3
+00:00:34,745 --> 00:00:38,053
+Où écrire le nom et le numéro ?
+Where should I write the name and number?
+
+4
+00:00:38,153 --> 00:00:42,349
+Écrivez le nom ici, et le numéro là.
+Write the name here, and the number there.
+
+5
+00:00:54,391 --> 00:00:57,699
+Et la date, s'il vous plaît ?
+And the date, please?
+
+6
+00:00:59,099 --> 00:01:03,799
+Écrivez la date ici, puis signez le document.
+Write the date here, then sign the document.
+
+7
+00:01:05,199 --> 00:01:08,267
+Je signe aussi le dossier ?
+Do I sign the file too?
+
+8
+00:01:09,267 --> 00:01:13,679
+Oui, vous signez le document et le dossier.
+Yes, you sign the document and the file.
+
+9
+00:01:15,279 --> 00:01:18,995
+Merci, vous êtes très gentille.
+Thank you, you are very kind.

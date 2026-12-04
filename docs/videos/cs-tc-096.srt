@@ -1,0 +1,44 @@
+1
+00:00:22,173 --> 00:00:26,177
+Bonjour, vous lisez un livre dans le train ?
+Hello, are you reading a book on the train?
+
+2
+00:00:27,577 --> 00:00:32,565
+Bonjour. Oui, c'est un très bon livre.
+Hello. Yes, it's a very good book.
+
+3
+00:00:33,965 --> 00:00:39,025
+Euh, oui ? Le livre parle d'une famille ?
+Um, yes? Is the book about a family?
+
+4
+00:00:39,125 --> 00:00:43,081
+Il parle d'une famille dans une grande ville.
+It's about a family in a big city.
+
+5
+00:00:55,623 --> 00:00:58,571
+Vous aimez lire dans le train ?
+Do you like reading on the train?
+
+6
+00:00:59,571 --> 00:01:04,103
+Oui, j'aime lire. Et vous ?
+Yes, I like reading. And you?
+
+7
+00:01:05,103 --> 00:01:10,715
+Oui, je lis souvent. Je peux vous le prêter après.
+Yes, I read often. I can lend it to you afterward.
+
+8
+00:01:12,315 --> 00:01:18,143
+Merci, c'est gentil. Je veux le lire après vous.
+Thank you, that's kind. I want to read it after you.
+
+9
+00:01:19,143 --> 00:01:23,507
+Avec plaisir. À bientôt !
+My pleasure. See you soon!

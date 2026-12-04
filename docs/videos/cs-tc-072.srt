@@ -1,0 +1,44 @@
+1
+00:00:21,969 --> 00:00:26,741
+Bonjour. J’ai très mal à la tête.
+Hello. I have a very bad headache.
+
+2
+00:00:28,141 --> 00:00:33,681
+Bonjour. Quand votre mal de tête a-t-il commencé ?
+Hello. When did your headache start?
+
+3
+00:00:34,681 --> 00:00:38,709
+Hier soir, et j’ai encore mal aujourd’hui.
+Yesterday evening, and it still hurts today.
+
+4
+00:00:40,109 --> 00:00:42,769
+Où avez-vous mal ?
+Where does it hurt?
+
+5
+00:00:54,411 --> 00:00:59,327
+À droite. La douleur est très forte.
+On the right. The pain is very strong.
+
+6
+00:01:00,727 --> 00:01:03,699
+Avez-vous de la fièvre ?
+Do you have a fever?
+
+7
+00:01:03,799 --> 00:01:06,627
+Je n’ai pas de fièvre.
+I don’t have a fever.
+
+8
+00:01:08,027 --> 00:01:12,343
+Vous pouvez prendre un médicament et vous reposer.
+You can take some medicine and rest.
+
+9
+00:01:13,943 --> 00:01:17,875
+Merci. D’accord.
+Thank you. Okay.
